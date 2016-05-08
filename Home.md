@@ -10,6 +10,7 @@ This is the release plan and wish list for implementing new features.
 
 ### Validation Layer
 The proposed validation layer can serve several purposes:
+
 1. model integrity check
 2. data source validation
 3. formula return output mismatch
