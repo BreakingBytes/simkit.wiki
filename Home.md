@@ -3,8 +3,7 @@ Welcome to the Carousel wiki!
 # Documentation
 Please see [Carousel package documentation](http://sunpower.github.io/Carousel/).
 
-# Presentation from 5th PVPMC Workshop - PVLIB User Group Meeting - 2016/5/10
-[Carousel PVLIB demo for user group meeting slides](./Carousel_PVLIB_demo_for_user_group_mtg.pdf)
+Slides from a presentation at the 5th PVPMC Workshop in Santa Clara, CA on May 10th, 2016 can be downloaded from this link: [Carousel PVLIB demo for user group meeting slides](./Carousel_PVLIB_demo_for_user_group_mtg.pdf).
 
 # Roadmap
 This is the release plan and wish list for implementing new features.
