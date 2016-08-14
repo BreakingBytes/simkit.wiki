@@ -5,7 +5,7 @@ Please see [Carousel package documentation](http://sunpower.github.io/Carousel/)
 
 ## Talks
 
-* [5th PVPMC Workshop in Santa Clara, CA on May 10th, 2016](https://pvpmc.sandia.gov/5th-pv-performance-modeling-collaborative-workshop-to-be-held-on-may-9-2016-in-santa-clara/) - slides can be downloaded from this link: [Carousel PVLIB demo for user group meeting slides](./Carousel_PVLIB_demo_for_user_group_mtg.pdf).
+* [2016 PVLib User Group Meeting](https://pvpmc.sandia.gov/resources/events/2016-pvlib-user-group-meeting/) at [5th PVPMC Workshop in Santa Clara, CA on May 10th, 2016](https://pvpmc.sandia.gov/5th-pv-performance-modeling-collaborative-workshop-to-be-held-on-may-9-2016-in-santa-clara/) - download slides here: [Carousel PVLIB demo for user group meeting slides](./Carousel_PVLIB_demo_for_user_group_mtg.pdf).
 * [PyData SF 2016 at Galvanize 8/12 - 8/14](http://pydata.org/sfo2016/) - download slides here: [Carousel PyData SF 2016](./Carousel-PyData-SFO-2016.pdf)
 
 # Roadmap
