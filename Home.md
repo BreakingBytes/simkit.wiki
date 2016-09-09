@@ -10,12 +10,16 @@ Please see [Carousel package documentation](http://sunpower.github.io/Carousel/)
     - download slides here: [Carousel PVLIB demo for user group meeting slides](./Carousel_PVLIB_demo_for_user_group_mtg.pdf).
 * [PyData SF 2016 at Galvanize 8/12 - 8/14](http://pydata.org/sfo2016/)
 
-    - download slides here: [Carousel PyData SF 2016](./Carousel-PyData-SFO-2016.pdf)
+    - download the [slides here](./Carousel-PyData-SFO-2016.pdf)
+    - watch the [talk on PyData TV](https://youtu.be/fcOrhliUKhI)
 
 # Roadmap
 This is the release plan and wish list for implementing new features.
 
 ## Feature Wish List
+
+### Test Layer
+This layer contains test data mapped to formulas that can be used to run automatic tests of formulas from the command line by using `carousel test <formula|calculation|simulation|model>`.
 
 ### Validation Layer
 The proposed validation layer can serve several purposes:
